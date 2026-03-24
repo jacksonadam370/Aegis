@@ -16,7 +16,7 @@ import {
   EyeOff,
   Settings2
 } from "lucide-react"
-import { cn } from "@/lib/utils"
+import { cn } from "@/utils/utils"
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip"
 
 type Tool = "select" | "bbox" | "polygon" | "keypoint" | "pan" | "zoom" | "eraser" | "sam" | "yolo"
